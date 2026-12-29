@@ -4193,7 +4193,9 @@ begin{figure*}
 
 
 \backslash
-caption{2-bit OR gate implementation}
+caption{
+\backslash
+raggedright{}2-bit OR gate implementation}
 \end_layout
 
 \begin_layout Plain Layout
@@ -4260,6 +4262,18 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+raggedright{}
+\end_layout
+
+\end_inset
+
 Truth table of OR logic diagram.
 \end_layout
 
@@ -76618,6 +76632,17 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+raggedright{}
+\end_layout
+
+\end_inset
 
 \family typewriter
 LOAD
@@ -81932,6 +81957,18 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+raggedright{}
+\end_layout
+
+\end_inset
+
 A good binary layout.
 \end_layout
 
