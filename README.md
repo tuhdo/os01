@@ -34,6 +34,13 @@ After completing this book, at the very least you will learn:
 
 [Download the book](https://github.com/tuhdo/os01/blob/master/Operating_Systems_From_0_to_1.pdf)
 
+# Reference manuals
+
+- [Intel 64 and IA-32 Architectures Software Developer's Manual](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html): Volumes 1 (basic architecture), 2 (instructions), and 3 (system programming). For exercise 4.3.1, use [Volume 2A, September 2016, section 1.3](https://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-vol-2a-manual.pdf#page=30).
+- [Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1, revision 050](https://cdrdv2-public.intel.com/821612/248966-Optimization-Reference-Manual-V1-050.pdf#page=124): exercise 4.9.1 uses the section on partial register stalls.
+- [Intel 3 Series Express Chipset Family Datasheet](https://www.intel.com/Assets/PDF/datasheet/316966.pdf): document 316966 covers the Q35 chipset used in the book.
+- [System V Application Binary Interface](https://www.sco.com/developers/gabi/): the generic ABI. For machine-specific details, see the [i386 and x86-64 processor supplements](https://gitlab.com/x86-psABIs).
+
 # The pedagogy of the book
 
 > You give a poor man a fish and you feed him for a day. You teach him to fish

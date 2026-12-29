@@ -696,7 +696,7 @@ Software specification
 ]Software specification document states rules relating desired 
 behavior of the output devices to all possible behavior of the 
 input devices, as well as any rules that other parts of the 
-problem domain must obey.Kovitz (1999)
+problem domain must obey (Kovitz, 1999).
 
 Simply put, software specification is interface design, with 
 constraints for the problem domain to follow e.g. the software 
@@ -741,12 +741,8 @@ documents are as follow:
 
 • System V Application Binary Interface
 
-Aside from the Intel's official website, the website of this book 
-also hosts the documents for convenience[footnote:
-Intel may change the links to the documents as they update their 
-website, so this book doesn't contain any link to the documents 
-to avoid confusion for readers.
-].
+See the reference manuals list on the book's website for links to
+the publishers: https://github.com/tuhdo/os01#reference-manuals.
 
 Intel documents divide the requirement and specification sections 
 clearly, but call the sections with different names. The 
@@ -810,9 +806,8 @@ the electrical flow. Similarly, at +3.5 v, current can flow
 through a transistor because the resistor value is lessened, 
 effectively enables electron flow, thus acts like a circuit with 
 a closed switch.[margin:
-If you want a deeper explanation of transistors e.g. how 
-electrons move, you should look at the video “How semiconductors 
-work” on Youtube, by Ben Eater.
+For more on electron flow, see Ben Eater's video “How
+semiconductors work” on YouTube.
 ]
 
 A bit has two states: 0 and 1, which is the building block of all 
@@ -866,12 +861,12 @@ Input that is either a 0 or 1.
 functions that transform binary values. Fortunately, a branch of 
 math that deals exclusively with binary values already existed, 
 called Boolean Algebra, developed in the 19[superscript:th]century by George Boole. With a sound mathematical theory as a 
-foundation logic gates were created. As logic gates implement 
-Boolean functions, a set of Boolean functions is functionally complete
+foundation logic gates were created. Logic gates implement 
+Boolean functions. A set of Boolean functions is functionally complete
 [margin:
 functionally complete
-]functionally complete, if this set can construct all other 
-Boolean functions can be constructed from. Later, Charles Sanders 
+]functionally complete if every Boolean function can be expressed 
+using only functions from the set. Later, Charles Sanders 
 Peirce (during 1880 -- 1881) proved that either Boolean function 
 of NOR or NAND alone is enough to create all other Boolean logic 
 functions. Thus NOR and NAND gates are functionally complete Peirce (1933)
@@ -1052,7 +1047,7 @@ we need to know its layout:
 
   [float Figure:
 [Figure 0.4:
-74HC00 Pin Layout (Source: 74HC00 datasheet, http://www.nxp.com/documents/data_sheet/74HC_HCT00.pdf
+74HC00 Pin Layout (Source: 74HC00 datasheet, https://assets.nexperia.com/documents/data-sheet/74HC_HCT00.pdf
 )
 ]
 
@@ -1069,7 +1064,7 @@ Then, the functionality of each pin:
 
   [float Table:
 [Table 1:
-Pin Description (Source: 74HC00 datasheet, http://www.nxp.com/documents/data_sheet/74HC_HCT00.pdf
+Pin Description (Source: 74HC00 datasheet, https://assets.nexperia.com/documents/data-sheet/74HC_HCT00.pdf
 )
 ]
 
@@ -1239,7 +1234,7 @@ could be memorized, less time spent looking up CPU manual to find
 instructions in bit forms and as a result, code was written 
 faster.
 
-Understand assembly language is crucial for low-level programming 
+Understanding assembly language is crucial for low-level programming 
 domains, even to this day. The more instructions a programmer 
 want to understand, the deeper understanding of machine 
 architecture is required.
@@ -1408,8 +1403,8 @@ useless software. In reverse, software can do everything hardware
 (that run the software) can, as programming languages are just an 
 easier way to use the hardware.
 
-In reality, even though all languages are equivalent in power, 
-not all of them are capable of express programs of each other. 
+Even when two languages can express the same computations, they
+may not express them equally well.
 Programming languages vary between two ends of a spectrum: high 
 level and low level. 
 
@@ -1620,17 +1615,16 @@ knows absolutely nothing about hardware, then it is impossible to
 read and write operating system code in C, even if he could have 
 20 years of writing application C code.
 
-With abstraction, a software engineer can also understand the 
-inner-working of a device without specialized knowledge of 
-physical circuit design, enables the software engineer to write 
-code that controls a device. The separation between logical and 
-physical implementation also entails that gate designs can be 
-reused even when the underlying technologies changed. For 
-example, in some distant future biological computer could be a 
-reality, and gates might not be implemented as CMOS but some kind 
-of biological cells e.g. as living cells; in either technology: 
-electrical or biological, as long as logic gates are physically 
-realized, the same computer design could be implemented.
+With abstraction, a software engineer can also understand the inner 
+workings of a device without specialized knowledge of the physical 
+circuit design. This also enables them to write code that controls 
+the device. The separation between logical and physical implementation 
+also entails that gate designs can be reused even when the underlying 
+technologies change. For example, in some distant future biological 
+computer could be a reality, and gates might not be implemented as 
+CMOS but some kind of biological cells e.g. as living cells; in 
+either technology: electrical or biological, as long as logic gates 
+are physically realized, the same computer design could be implemented.
 
 Computer Architecture
 
@@ -1691,7 +1685,7 @@ desktop computer
 with an input and output system designed for a human user, with 
 moderate resources enough for regular use. The input system 
 usually includes a mouse and a keyboard, while the output system 
-usually consists of a monitor that can display a large mount of 
+usually consists of a monitor that can display a large number of 
 pixels. The computer is enclosed in a chassis large enough for 
 putting various computer components such as a processor, a 
 motherboard, a power supply, a hard drive, etc.
@@ -1827,7 +1821,7 @@ resources.
 [margin:
 Field Programmable Gate Array
 ]Field Programmable Gate ArrayField Gate Programmable Array (FPGA
-FPGA) is a hardware an array of reconfigurable gates that makes 
+FPGA) is a hardware array of reconfigurable gates that makes 
 circuit structure programmable after it is shipped away from the 
 factory[footnote:
 This is why it is called Field Gate Programmable Array. It is 
@@ -2068,10 +2062,9 @@ form of machine language) are stored and retrieved to be executed
 by the CPU; memory also stores data needed by some software. Memory 
 in a Von Neumann machine does not distinguish between which bytes 
 are data and which bytes are software instructions. It's up to 
-the software to decide, and if somehow data bytes are fetched and 
-executed as instructions, CPU still does it if such bytes 
-represent valid instructions, but will produce undesirable 
-results. To a CPU, there's no code and data; both are merely 
+the software to decide. If the CPU fetches data bytes as instructions
+and they encode valid instructions, it can execute them, with unintended results.
+To a CPU, there's no code and data; both are merely 
 different types of instructions for it to act on: one tells it how to do 
 something in a specific manner, and one is necessary materials 
 for it to carry out such an action.
@@ -2080,7 +2073,7 @@ RAM is controlled by a device called a memory controllermemory controller
 . Currently, most processors have this device embedded, so the 
 CPU has a dedicated memory bus connecting the processor to the 
 RAM. On older CPUs[footnote:
-Prior to the CPU's produced in 2009
+Prior to the CPUs produced in 2009
 ], however, this device was located in a chip also known as MCH 
 or Memory Controller HubMemory Controller Hub. In this case, the 
 CPU does not communicate directly with the RAM, but with the MCH 
@@ -2105,10 +2098,9 @@ from an external power source.
 Bus[margin:
 Bus
 ]Bus is a subsystem that transfers data between computer 
-components or between computers. Physically, buses are just 
-electrical wires that connect all components together with each 
-wire transfering a single big chunk of data. The total number of wires is 
-called bus width[margin:
+components or between computers. On a simple parallel bus, each
+data wire carries one bit per transfer. The number of data bits
+transferred in parallel is called the bus width[margin:
 bus width
 ]bus width, and is dependent on how many wires a CPU can support. 
 If a CPU can only accept 16 bits at a time, then the bus has 16 
@@ -2256,8 +2248,8 @@ low-level code that interacts directly with hardware, assembly
 code is unavoidable. Also, understand how a compiler generates 
 assembly code could improve a programmer's productivity. For 
 example, if a job or school assignment requires us to write 
-assembly code, we can simply write it in C, then let gcc does the 
-hard working of writing the assembly code for us. We merely 
+assembly code, we can simply write it in C, then let gcc do the 
+hard work of writing the assembly code for us. We merely 
 collect the generated assembly code, modify as needed and be done 
 with the assignment.
 
@@ -2379,7 +2371,7 @@ format:
   the above example, the address is 0x4004d6.
 
 • The second column is assembly instruction in raw hex values. In 
-  the above example, the address is 0x55.
+  the above example, the value is 0x55.
 
 • The third column is the assembly instruction. Depends on the 
   section, the assembly instruction might be meaningful or 
@@ -2473,7 +2465,10 @@ We only need to learn general-purpose instructions listed chapter
 5.1 for our OS. Chapter 7 describes the purpose of each category. 
 Gradually, we will learn all of these instructions.
 
-Read section 1.3 in volume 2, exclude sections 1.3.5 and 1.3.7.
+Read Notational Conventions in Volume 2A of the Intel Software
+Developer's Manual (September 2016, section 1.3). Skip the subsections
+on segmented addressing (1.3.5) and syntax for CPUID, control registers,
+and model-specific registers (1.3.7).
 
   Experiment with assembly code 
 
@@ -3046,23 +3041,23 @@ Remember, using bin format generates 16-bit code by default
 
     generates the machine code:
 
-    67 ff 24 8d 34 12 00 00
+    67 ff 24 85 34 12 00 00
 
-    • 0x67 is an address-size override prefix. Its meaning is 
-      that if an instruction runs a default address size e.g. 
-      16-bit, the use of prefix enables the instruction to use 
-      non-default address size, e.g. 32-bit or 64-bit. Since the 
-      binary is supposed to be 16-bit, 0x67 changes the 
-      instruction to 32-bit mode.
+    • 0x67 is an address-size override prefix. In this 16-bit
+      example it selects 32-bit addressing for this instruction;
+      it does not change the operand size.
 
     • 0xff is the opcode.
 
     • 0x24 is the ModR/M byte. The value suggests that a SIB byte 
       follows, according to table [mod-rm-32].
 
-    • 34 12 00 00 is the displacement. As can be seen, the 
-      displacement is 4 bytes in size, which is equivalent to 
-      32-bit, due to address-size override prefix.
+    • 0x85 is the SIB byte: the index is EAX scaled by four, and
+      there is no base register. With ESI as the base instead,
+      jmp [eax * 4 + esi] has SIB byte 0x86 and no displacement.
+
+    • 34 12 00 00 is the four-byte displacement required by the
+      no-base encoding, in little-endian order.
 
   Immediate When an instruction accepts a fixed value, e.g. 
   0x1234, as an operand, this optional field holds the value. 
@@ -3175,11 +3170,8 @@ lists the information of available CPUs and its features in flags
 field.
 ]
 
-    Compat/Leg Mode Many instructions do not have this field, but 
-      instead is replaced with Compat/Leg Mode, which stands for 
-      Compatibility or Legacy Mode. This mode enables 64-bit 
-      variants of instructions to run normally in 16 or 32-bit 
-      mode. [float MarginTable:
+    Compat/Leg Mode shows whether the encoding is valid in
+      compatibility or legacy mode (16- or 32-bit code). [float MarginTable:
 [MarginTable 2:
 Notations in Compat/Leg Mode
 ]
@@ -3395,8 +3387,8 @@ means the destination address is 0x1234 bytes away from the start
 of a data segment.
 
 The jmp instruction with opcode FF /5 enables jumping to a far, 
-absolute address stored in a memory location (as opposed to /4, 
-which means stored in a register); in short, a far pointer. To 
+absolute address stored in a memory location (unlike /4, which can read a near target from a
+register or memory); in short, a far pointer. To 
 generate such instruction, the keyword far is needed to tell nasm 
 we are using a far pointer:
 
@@ -3406,16 +3398,16 @@ is generated into:
 
 67 ff 28
 
-Since 28 is the value in the 5th column of the table [mod-rm-32][footnote:
-Remember the prefix 67 indicates the instruction is used as 
-32-bit. The prefix only added if the default environment is 
-assumed as 16-bit when generating code by an assembler.
-] that refers to [eax], we successfully generate an instruction 
-for a far jump. After CPU runs the instruction, the program 
-counter eip and code segment register cs is set to the memory 
-address, stored in the memory location that eax points to, and 
-CPU starts fetching code from the new address in cs and eip. To 
-make it more concrete, here is an example:
+The ModR/M byte 28 selects the /5 opcode extension and the
+memory operand [eax] in table [mod-rm-32][footnote:
+In 16-bit code, the address-size prefix 67 lets the instruction
+use EAX to address memory. It does not change the size of the
+offset in the far pointer.
+]. In this 16-bit example, the CPU reads a 16-bit offset followed
+by a 16-bit segment value from DS:EAX, then fetches the next
+instruction at the new CS:IP. In 32-bit code the same assembly
+instruction encodes as ff 28 and reads a 32-bit offset followed
+by a 16-bit segment selector, as the figure shows.
 
 
 
@@ -3424,16 +3416,13 @@ make it more concrete, here is an example:
 
 
 
-The far address consumes total of 6 bytes in size for a 16-bit 
-segment and 32-bit address, which is encoded as m16:32 from the 
-table [jmp-instruction]. As can be seen from the figure above, 
-the blue part is a segment address, loaded into cs register with 
-the value 0x5678; the red part is the memory address within that 
-segment, loaded into eip register with the value 0x1234 and start 
-executing from there. 
+This six-byte far pointer is the m16:32 operand in table
+[jmp-instruction]. The CPU loads the red bytes (34 12 00 00)
+into EIP as the little-endian offset 0x00001234 and the blue
+bytes (78 56) into CS as the selector 0x5678.
 
 Finally, the jmp instructions with EA opcode jump to a direct 
-absolute address. For example, the instruction:
+absolute address. Back in 16-bit code, the instruction:
 
 jmp 0x5678:0x1234
 
@@ -3441,8 +3430,8 @@ is generated into:
 
 ea 34 12 78 56
 
-The address 0x5678:0x1234 is right next to the opcode, unlike FF 
-/5 instruction that needs an indirect address in eax register.
+The address 0x5678:0x1234 is encoded directly after the opcode. In the FF
+/5 example, the far pointer is read from memory instead.
 
 We skip the jump instruction with REX prefix, as it is a 64-bit 
 instruction. 
@@ -3451,14 +3440,14 @@ instruction.
 
   Examine compiled data
 
-In this section, we will examine how data definition in C maps to 
-its assembly form. The generated code is extracted from .bss 
-section. That means, the assembly code displayed has no[footnote:
+In this section, we examine how C data definitions are represented
+in memory. The command below displays data from the .data and .bss
+sections. The instruction mnemonics are the disassembler's
+interpretation of the data[footnote:
 Actually, code is just a type of data, and is often used for 
 hijacking into a running program to execute such code. However, 
 we have no use for it in this book.
-], aside from showing that such a value has an equivalent 
-assembly opcode that represents an instruction.
+]; they are not instructions the program executes.
 
 The code-assembly listing is not random, but is based on Chapter 
 4 of Volume 1, “Data Type”. The chapter lists fundamental data 
@@ -4068,13 +4057,11 @@ variable are changed to:
 
   String Data Types
 
-Although share the same name, string as defined by x86 is 
-different than a string in C. x86 defines string as “continuous 
-sequences of bits, bytes, words, or doublewords”. On the other 
-hand, C defines a string as an array of 1-byte characters with a 
-zero as the last element of the array to make a null-terminated 
-string. This implies that strings in x86 are arrays, not C 
-strings. A programmer can define an array of bytes, words or 
+The x86 and C definitions of a string differ. The Intel manual
+describes strings as “continuous 
+sequences of bits, bytes, words, or doublewords”. In C, a sequence
+of characters ending at the first null character is a null-terminated
+string. An x86 string need not have a null terminator. A programmer can define an array of bytes, words or 
 doublewords with char or uint8_t, short or uint16_t and int or 
 uint32_t, except an array of bits. However, such a feature can be 
 easily implemented, as an array of bits is essentially any array 
@@ -4294,22 +4281,18 @@ with the length of 10:
 
 };
 
-  To access a name, we simply adjust the column index[footnote:
-The left index is called column index since it changes the index 
-based on a column.
-] e.g. names[0], names[1]. To access individual character within 
-  a name, we use the row index[footnote:
-Same with column index, the right index is called row index since 
-it changes the index based on a row.
+  The first subscript selects a name, or row[footnote:
+Each row reserves ten bytes for one name, including its null terminator.
+] e.g. names[0], names[1]. The second subscript selects a character,
+  or column, within that row[footnote:
+Subscripts start at zero, so the first character is in column zero.
 ] e.g. names[0][0] gives the character “J”, names[0][1] gives the 
   character “o” and so on.
 
-  Without such syntax, we need to create a 20-byte array e.g. 
-  names[20], and whenever we want to access a character e.g. to 
-  check if the names contains with a number in it, we need to 
-  calculate the index manually. It would be distracting, since we 
-  constantly need to switch thinkings between the actual problem 
-  and the translate problem. 
+  If we stored the same names in a flat array of 20 bytes, we would
+  write names[10 * row + column] to select a character. With two
+  subscripts, we write names[row][column] instead. We can focus on
+  what to do with the character rather than how to calculate its position.
 
   Since this is a repeating pattern, C abstracts away this 
   problem with the syntax for define and manipulating 
@@ -4529,9 +4512,9 @@ int main(int argc, char *argv[]) {
 
      80483e9:       mov    DWORD PTR [ebp-0x34],eax
 
-    The assembly code is straight forward: variable i and j are 
-    stored in eax and edx respectively, then added together with 
-    the add instruction, and the final result is stored into eax. 
+    The first two instructions load the values of i and j into
+    edx and eax, respectively. The add instruction adds these
+    values and leaves the result in eax.
     Then, the result is saved into the local variable add, which 
     is at the location [ebp-0x34].
 
@@ -4691,8 +4674,9 @@ Unsigned multiply is perform by mul instruction.
 
     
 
-    After shifting to the left, the right most bit is set for 
-    Carry Flag in EFLAGS register.
+    Each left shift fills the low bits with zeros. The last bit
+    shifted out at the high end is saved in the carry flag of
+    EFLAGS.
 
   Expression: int shr = i >> 8;
 
@@ -5005,8 +4989,8 @@ in hardware.
 
     Similar to ++i syntax, and is left as an exercise to readers.
 
-Read section 3.5.2.4, “Partial Register Stalls” to understand 
-register stalls in general.
+Read “Partial Register Stalls” in Volume 1 of Intel's Optimization
+Reference Manual (section 3.5.2.3 in revision 050).
 
   Read the sections from 7.3.1 to 7.3.7 in volume 1.
 
@@ -5248,38 +5232,15 @@ on stack to ebp, the closer it is to a function name.
 
 
 
-                       +-------------------+            +-------------------+            +-------------------+            +-------------------+
-                       |      ebp+0xc      |            |      ebp+0x8      |            |      ebp+0x4      |            |        ebp        |
-                       +-------------------+            +-------------------+            +-------------------+            +-------------------+
-                                                                                                                                ---------------
-                               \downarrow
-                      \downarrow
-                      \downarrow
-                      \downarrow
-  
-+----------+-----+-----+-----+--------------+-----+-----+-----+--------------+-----+-----+-----+--------------+-----+-----+-----+-------------+
-|          | 00  | 01  | 02  |     03       | 04  | 05  | 06  |     07       | 08  | 09  | 0a  |     0b       | 0c  | 0d  | 0e  |     0f      |
-+----------+--------------------------------+--------------------------------+--------------------------------+-------------------------------+
-| 0x10000  |               b                |               a                |        Return Address          |            Old ebp            |
-+----------+--------------------------------+--------------------------------+--------------------------------+-------------------------------+
-                                                                                                                                               
-                                                                                         +-------------------+            +-------------------+
-                                                                                         |      ebp+0x8      |            |      ebp+0x4      |
-                                                                                         +-------------------+            +-------------------+
-                                                                                                 \downarrow
-                      \downarrow
-  
-+----------+-----+-----+-----+--------------+-----+-----+-----+--------------+-----+-----+-----+--------------+-----+-----+-----+-------------+
-|          | 00  | 01  | 02  |     03       | 04  | 05  | 06  |     07       | 08  | 09  | 0a  |     0b       | 0c  | 0d  | 0e  |     0f      |
-                                                                             +-----                           +-----            +-------------+
-+----------+-----+-----+-----+--------------+-----+-----+-----+--------------+-----+-----+-----+--------------+-------------------------------+
-|  0xffe0  |     |     |     |              |     |     |     |              |     |     |     |      N       |               i               |
-+----------+-----+-----+-----+--------------+-----+-----+-----+--------------+-----+-----+-----+--------------+-------------------------------+
+  Row base   Byte offsets   Address range       Frame slot
+  0x10000    00-03          0x10000-0x10003     [ebp]     Old ebp
+             04-07          0x10004-0x10007     [ebp+0x4] Return address
+             08-0b          0x10008-0x1000b     [ebp+0x8] a
+             0c-0f          0x1000c-0x1000f     [ebp+0xc] b
+  0xfff0     08-0b          0x0fff8-0x0fffb     [ebp-0x8] N
+             0c-0f          0x0fffc-0x0ffff     [ebp-0x4] i
 
-
-
-
-N = Next local variable starts here
+N marks the start of an unused four-byte slot in this example.
 
 From the figure, we can see that a and b are laid out in memory 
 with the exact order as written in C, relative to the return 
@@ -5307,7 +5268,7 @@ int add(int a, int b) {
 
 int main(int argc, char *argv[]) {
 
-    add(1,1);
+    add(1,2);
 
 
 
@@ -10411,14 +10372,14 @@ int main(int argc, char *argv[])
 
   Single stepping
 
-When breakpoint is implemented, it is easy to implement single 
-stepping: a debugger simply places another int 3 opcode in the 
-next instruction. So, when a programmer sets a breakpoint at an 
-instruction, the next instruction is automatically set by the 
-debugger, thus enable instruction by instruction debugging. 
-Similarly, source line by line debugging is just the placements 
-of the very first opcodes in the two statements with two int 3 
-opcodes.
+On x86, a debugger can step one machine instruction by setting
+the trap flag (TF) in EFLAGS and resuming the program. After the
+instruction executes, the processor normally raises a debug
+exception. This works even if the instruction takes a branch: the
+debugger need not guess the next address or put an INT3 there. To
+step one source line, the debugger uses line information from the
+compiler to decide when to stop. A single source line can span
+several instructions.
 
   How a debugger understands high level source code
 
@@ -10904,7 +10865,7 @@ A bootloader loads an OS, or an application [footnote:
 Many embedded devices don't use an OS. In embedded systems, the 
 bootloader is simply included in boot firmware and no bootloader 
 is needed. 
-] that runs and communicate directly with hardware. To run an OS, 
+] that runs and communicates directly with hardware. To run an OS, 
 the first thing to write is a bootloader. In this chapter, we are 
 going to write a rudimentary bootloader, as our main focus is 
 writing an operating system, not a bootloader. More 
@@ -11110,7 +11071,7 @@ $ dd conv=notrunc if=bootloader of=disk.img bs=512 count=1 seek=0
 The option conv=notrunc preserves the original size of the floppy 
 disk. Without this option, the 1.4 MB disk image will be 
 completely replaced by the new disk.img with only 512 bytes, and 
-we do not want that happens. 
+we do not want that. 
 
 In the past, developing an operating system is complicated 
 because a programmer needs to understand specific hardware he is 
@@ -11326,6 +11287,21 @@ Or whatever message you want.
     • ds:si = Zero terminated string
 
     Return: None
+
+  For the flat binary in this exercise, keep ORG 0x7c00 and set
+  DS to zero before loading the string address into SI. This
+  makes DS:SI point to the string where the BIOS loaded it.
+  Before the first CALL or INT, set up a stack: with interrupts
+  disabled, set SS to zero and SP to 0x7c00. Clear the direction
+  flag so LODSB moves forward.
+
+  In text mode, INT 0x10 with AH=0x09 writes the character in AL
+  with attribute BL; AH=0x0a preserves the existing attribute.
+  Both take the display page in BH (zero for page 0) and the
+  repeat count in CX. Neither advances the cursor, so move it
+  before printing the next character. Return from a simple
+  routine with RET; use LEAVE only to dismantle a stack frame
+  you set up.
 
   Test the routines by putting each in the bootloader source, 
   compile and run. To debug, run GDB and set a breakpoint at a 
@@ -11988,7 +11964,7 @@ BOOTLOADER=$(BUILD_DIR)/bootloader/bootloader.o
 
 OS=$(BUILD_DIR)/os/sample.o
 
-DISK_IMG=disk.img
+DISK_IMG=$(BUILD_DIR)/disk.img
 
 
 
@@ -12139,7 +12115,7 @@ defined by ?=.
 +------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | SRCS = lib1.c lib2.c main.c
 
-OBJS := $(SRC:.o=.c)
+OBJS := $(SRCS:.c=.o)
 
 
 ⇒ OBJS has the value lib1.o lib2.o main.o  | This syntax is called substitution reference. A part of 
@@ -12169,11 +12145,13 @@ prerequisites must be satisfied before entering main body of target
 error is returned, Make terminates the whole build process and 
 prints an error on the command line.
 
-Each time make runs, by default if no target is supplied, it 
-starts with all target, go through every prerequisites and 
-finally the body of all. all is analogous to main in other 
-programming languages. However, if make is given a target, it 
-will start from that target instead of main. This feature is 
+When you run make without naming a target, it builds the default
+goal. Unless you set the default goal explicitly, Make chooses
+the first eligible target in the makefile. In this example, that
+target is all. Make updates its prerequisites before running its
+recipe, if the recipe is needed. If you name a target on the
+command line, Make builds that target instead.
+This feature is 
 useful to automate multiple aspects in a project. For example, 
 one target is for building the project, one target is for 
 generating the documents e.g. test reports, another target for 
@@ -14368,7 +14346,7 @@ $(BUILD_DIR)/%.o: %.c
 
 $(OS): $(OS_OBJS)
 
-	ld -m elf_i386 -T@|\color{blue}\bfseries os.lds|@ $(OS_OBJS) -o 
+	ld -m elf_i386 -T @|\color{blue}\bfseries os.lds|@ $(OS_OBJS) -o 
 $@
 
 
@@ -15336,9 +15314,9 @@ PHDRS
 
 {
 
-  headers PT_PHDR FILEHDR PHDRS;
+  headers PT_PHDR PHDRS;
 
-  code PT_LOAD;
+  code PT_LOAD FILEHDR PHDRS;
 
 }
 
@@ -15389,7 +15367,7 @@ the ld command used in os/Makefile:
 
 $(OS): $(OS_OBJS)
 
-	ld -m elf_i386 @|\color{red}\bfseries -nmagic|@ -Tos.lds 
+	ld -m elf_i386 @|\color{red}\bfseries -nmagic|@ -T os.lds 
 $(OS_OBJS) -o $@
 
 Finally, we also need to update the top-level Makefile to write 
@@ -15404,8 +15382,7 @@ $ ls -l build/os/os
 
 
 
-We update the rule so that the sectors are automatically 
-calculated:
+Copy the ELF file through its last byte, including any partial sector:
 
 ..... above content omitted ....
 
@@ -15416,12 +15393,23 @@ bootdisk:  bootloader os
 	dd conv=notrunc if=$(BOOTLOADER) of=$(DISK_IMG) bs=512 count=1 
 seek=0
 
-	dd conv=notrunc if=$(OS) of=$(DISK_IMG) bs=512 count=$$(($(shell 
-stat --printf="%s" $(OS))/512)) seek=1
+	dd conv=notrunc if=$(OS) of=$(DISK_IMG) bs=512 seek=1
 
-After updating the everything, recompiling the executable binary 
-and we get the desired offset and virtual memory at 0x100 and 
-0x600, respectively:
+Current GNU ld requires the program header table to lie inside a
+loadable segment. In the final script, FILEHDR and PHDRS on
+PT_LOAD include the ELF and program headers in that segment. The
+loadable segment starts at file offset zero and address 0x500.
+The .text section still starts at file offset 0x100 and address
+0x600.
+
+The following readelf transcript and debugger screenshots are
+from the original build; header rows and instruction bytes can
+differ. To run the example with a current toolchain, use the
+files in code/chapter8/os and run make -B before make qemu. The
+rebuilt image is build/disk.img. The sample remains in real
+mode, so its Makefile uses GCC -m16. Its C entry point halts
+rather than returning: the bootloader jumps to it without
+pushing a return address.
 
 
 
@@ -16053,16 +16041,11 @@ space is called virtual memory.
 
   Virtual Memory
 
-Physical memory is a contagious memory locations that has a 
-simple mapping between a physical memory address and its 
-corresponding location in memory, decoded by memory controller. 
-On the other hand, *virtual memory* does not have direct mapping 
-between a memory address and the corresponding physical memory 
-location, even though it appears contagious from the view of an 
-userspace program. Instead, virtual memory address is translated 
-by OS into an actual physical memory address. For that reason, 
-even addresses appear next to each other in virtual memory space, 
-they are scattered through out the physical memory.
+A physical RAM address identifies a location that the memory
+controller can access. A user-space program uses virtual addresses
+instead. The processor translates these addresses using mappings
+set up by the operating system. Two pages that are contiguous in
+virtual memory need not be contiguous in physical memory.
 
 Why virtual memory is needed? Because virtual memory reduces the 
 complexity of programming, by giving each program an illusion 
