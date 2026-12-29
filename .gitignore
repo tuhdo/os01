@@ -1,2 +1,3 @@
 *.png
 *.lyx~
+/book_src/build/

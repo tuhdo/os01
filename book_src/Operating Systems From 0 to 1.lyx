@@ -1678,15 +1678,15 @@ Software specification
 \emph default
  document states rules relating desired behavior of the output devices to
  all possible behavior of the input devices, as well as any rules that other
- parts of the problem domain must obey.
+ parts of the problem domain must obey 
 \begin_inset CommandInset citation
-LatexCommand cite
+LatexCommand citep
 key "Kovitz_psr"
 literal "true"
 
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
@@ -1752,20 +1752,16 @@ System V Application Binary Interface
 \end_layout
 
 \begin_layout Standard
-Aside from the Intel's official website, the website of this book also hosts
- the documents for convenience
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-Intel may change the links to the documents as they update their website,
- so this book doesn't contain any link to the documents to avoid confusion
- for readers.
-\end_layout
+The 
+\begin_inset CommandInset href
+LatexCommand href
+name "reference manuals list"
+target "https://github.com/tuhdo/os01#reference-manuals"
+literal "false"
 
 \end_inset
 
-.
+ on the book's website links to these documents at their publishers' sites.
 \end_layout
 
 \begin_layout Standard
@@ -1981,8 +1977,19 @@ v, current can flow through a transistor because the resistor value is lessened,
 status collapsed
 
 \begin_layout Plain Layout
-If you want a deeper explanation of transistors e.g.
- how electrons move, you should look at the video 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+raggedright{}
+\end_layout
+
+\end_inset
+
+For more on electron flow, see Ben Eater's video 
 \begin_inset Quotes eld
 \end_inset
 
@@ -1990,7 +1997,7 @@ How semiconductors work
 \begin_inset Quotes erd
 \end_inset
 
- on Youtube, by Ben Eater.
+ on YouTube.
 \end_layout
 
 \end_inset
@@ -2212,7 +2219,7 @@ century by George Boole.
 .
  
 \emph default
-As logic gates implement Boolean functions, a set of Boolean functions is
+Logic gates implement Boolean functions. A set of Boolean functions is
  
 \begin_inset Index idx
 status collapsed
@@ -2240,8 +2247,7 @@ functionally complete
 \emph on
 functionally complete
 \emph default
-, if this set can construct all other Boolean functions can be constructed
- from.
+ if every Boolean function can be expressed using only functions from the set.
  Later, Charles Sanders Peirce (during 1880 – 1881) proved that either Boolean
  function of NOR or NAND alone is enough to create all other Boolean logic
  functions.
@@ -3086,7 +3092,7 @@ status collapsed
 
 \begin_layout Plain Layout
 
-http://www.nxp.com/documents/data_sheet/74HC_HCT00.pdf
+https://assets.nexperia.com/documents/data-sheet/74HC_HCT00.pdf
 \end_layout
 
 \end_inset
@@ -3141,7 +3147,7 @@ status collapsed
 
 \begin_layout Plain Layout
 
-http://www.nxp.com/documents/data_sheet/74HC_HCT00.pdf
+https://assets.nexperia.com/documents/data-sheet/74HC_HCT00.pdf
 \end_layout
 
 \end_inset
@@ -4187,7 +4193,9 @@ begin{figure*}
 
 
 \backslash
-caption{2-bit OR gate implementation}
+caption{
+\backslash
+raggedright{}2-bit OR gate implementation}
 \end_layout
 
 \begin_layout Plain Layout
@@ -4254,6 +4262,18 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+raggedright{}
+\end_layout
+
+\end_inset
+
 Truth table of OR logic diagram.
 \end_layout
 
@@ -4667,7 +4687,7 @@ hlt
 \end_layout
 
 \begin_layout Standard
-Understand assembly language is crucial for low-level programming domains,
+Understanding assembly language is crucial for low-level programming domains,
  even to this day.
  The more instructions a programmer want to understand, the deeper understanding
  of machine architecture is required.
@@ -5015,7 +5035,7 @@ A decoder is built out of logic gates similar to other digital devices.
  retrievable.
  A storage device can be a magnetized device that uses magnetism to store
  information, or it can be made out of electrical circuits that can change
- and rermember states when a voltage is applied.
+ and remember states when a voltage is applied.
  Regardless of the technology used, as long as the device can store data
  and is accessible to retrieve data, it suffices.
  Indeed, the modern devices are so complex that it is impossible and unnecessary
@@ -5307,8 +5327,8 @@ Any software logic a programming language can implement, hardware can also
 \end_layout
 
 \begin_layout Standard
-In reality, even though all languages are equivalent in power, not all of
- them are capable of express programs of each other.
+Even when two languages can express the same computations, they may not
+ express them equally well.
  Programming languages vary between two ends of a spectrum: high level and
  low level.
  
@@ -5810,11 +5830,11 @@ programmable programming language
 \end_layout
 
 \begin_layout Standard
-With abstraction, a software engineer can also understand the inner-working
- of a device without specialized knowledge of physical circuit design, enables
- the software engineer to write code that controls a device.
+With abstraction, a software engineer can also understand the inner workings
+ of a device without specialized knowledge of the physical circuit design.
+ This also enables them to write code that controls the device.
  The separation between logical and physical implementation also entails
- that gate designs can be reused even when the underlying technologies changed.
+ that gate designs can be reused even when the underlying technologies change.
  For example, in some distant future biological computer could be a reality,
  and gates might not be implemented as CMOS but some kind of biological
  cells e.g.
@@ -6030,7 +6050,7 @@ desktop computer
  is a general-purpose computer with an input and output system designed
  for a human user, with moderate resources enough for regular use.
  The input system usually includes a mouse and a keyboard, while the output
- system usually consists of a monitor that can display a large mount of
+ system usually consists of a monitor that can display a large number of
  pixels.
  The computer is enclosed in a chassis large enough for putting various
  computer components such as a processor, a motherboard, a power supply,
@@ -6843,7 +6863,7 @@ FPGA
 
 FPGA
 \emph default
-) is a hardware an array of reconfigurable gates that makes circuit structure
+) is a hardware array of reconfigurable gates that makes circuit structure
  programmable after it is shipped away from the factory
 \begin_inset Foot
 status collapsed
@@ -7618,9 +7638,8 @@ Memory
  needed by some software.
  Memory in a Von Neumann machine does not distinguish between which bytes
  are data and which bytes are software instructions.
- It's up to the software to decide, and if somehow data bytes are fetched
- and executed as instructions, CPU still does it if such bytes represents
- valid instructions, but will produce undesirable results.
+ It's up to the software to decide. If the CPU fetches data bytes as instructions
+ and they encode valid instructions, it can execute them, with unintended results.
  To a CPU, there's no code and data; both are merely different types of
  data for it to act on: one tells it how to do something in a specific manner,
  and one is necessary materials for it to carry such action.
@@ -7649,7 +7668,7 @@ memory controller
 status open
 
 \begin_layout Plain Layout
-Prior to the CPU's produced in 2009
+Prior to the CPUs produced in 2009
 \end_layout
 
 \end_inset
@@ -7825,9 +7844,8 @@ Bus
 \emph default
  is a subsystem that transfers data between computer components or between
  computers.
- Physically, buses are just electrical wires that connect all components
- together and each wire transfer a single big chunk of data.
- The total number of wires is called 
+ On a simple parallel bus, each data wire carries one bit per transfer.
+ The number of data bits transferred in parallel is called the 
 \emph on
 
 \begin_inset Index idx
@@ -8225,7 +8243,7 @@ most of the time
 \family typewriter
 gcc
 \family default
- does the hard working of writing the assembly code for us.
+ do the hard work of writing the assembly code for us.
  We merely collect the generated assembly code, modify as needed and be
  done with the assignment.
 \end_layout
@@ -8299,7 +8317,7 @@ hello.c
 
 \end_inset
 
- thath prints 
+ that prints 
 \begin_inset Quotes eld
 \end_inset
 
@@ -9222,7 +9240,10 @@ Chapter 7
 \end_layout
 
 \begin_layout Exercise
-Read section 1.3 in volume 2, exclude sections 1.3.5 and 1.3.7.
+Read Notational Conventions in Volume 2A of the Intel Software
+ Developer's Manual (September 2016, section 1.3). Skip the subsections
+ on segmented addressing (1.3.5) and syntax for CPUID, control
+ registers, and model-specific registers (1.3.7).
 \end_layout
 
 \begin_layout Section
@@ -26692,15 +26713,7 @@ generates the machine code:
 0x67
 \family default
  is an address-size override prefix.
- Its meaning is that if an instruction runs a default address size e.g.
- 16-bit, the use of prefix enables the instruction to use non-default address
- size, e.g.
- 32-bit or 64-bit.
- Since the binary is supposed to be 16-bit, 
-\family typewriter
-0x67
-\family default
- changes the instruction to 32-bit mode.
+ In this 16-bit example it selects 32-bit addressing for this instruction; it does not change the operand size.
 \end_layout
 
 \begin_layout Itemize
@@ -26728,7 +26741,7 @@ reference "mod-rm-32"
 
 \end_inset
 
-, the value suggests that a SIB byte follows, .
+, this value indicates that a SIB byte follows.
 \end_layout
 
 \begin_layout Itemize
@@ -26755,7 +26768,7 @@ noprefix "false"
 \family typewriter
 0x85
 \family default
- can be destructured into bits as follow:
+ has the following fields:
 \end_layout
 
 \begin_deeper
@@ -26780,7 +26793,7 @@ noprefix "false"
 \begin_layout Plain Layout
 
 \series bold
-SS
+Scale
 \end_layout
 
 \end_inset
@@ -26800,7 +26813,7 @@ SS
 \begin_layout Plain Layout
 
 \series bold
-R/M
+Index
 \end_layout
 
 \end_inset
@@ -26829,7 +26842,7 @@ R/M
 \begin_layout Plain Layout
 
 \series bold
-REG
+Base
 \end_layout
 
 \end_inset
@@ -26935,48 +26948,25 @@ REG
 \end_layout
 
 \begin_layout Standard
-The above values are obtained through the columns 
-\series bold
-SS
-\series default
-,
-\series bold
- R/M
-\series default
- and finally the 8 column of 
-\series bold
-REG
-\series default
- respectively.
- The total bits combined into the value 
+The scale, index and base fields are 
 \family typewriter
-10000101
+10
 \family default
-, which is 
+, 
 \family typewriter
-0x85 
+000
 \family default
-in hex value.
- By default, if a register after the displacement is not specified, it is
- set to 
-\family typewriter
-EBP
-\family default
- register, and thus the 6
-\begin_inset script superscript
-
-\begin_layout Plain Layout
-th
-\end_layout
-
-\end_inset
-
- column (bit pattern 
+ and 
 \family typewriter
 101
 \family default
-) is always chosen.
- If the example uses another register:
+, giving a SIB byte of 
+\family typewriter
+0x85
+\family default
+.
+ The first two fields specify an index of EAX scaled by four.
+ With Mod = 00, a base field of 101 means no base register and a 32-bit displacement; it does not select EBP.
 \end_layout
 
 \begin_layout Example
@@ -26984,7 +26974,7 @@ For example:
 \end_layout
 
 \begin_layout LyX-Code
-jmp [eax * 4 + eax + 
+jmp [eax * 4 + 
 \color red
 esi
 \color inherit
@@ -26992,24 +26982,12 @@ esi
 \end_layout
 
 \begin_layout Standard
-the 
-\family typewriter
-SIB
-\family default
- byte becomes 
+Here ESI is the base register (110).
+ The scale and index are unchanged, so the SIB byte is 
 \family typewriter
 0x86
 \family default
- instead of , which is in the 7
-\begin_inset script superscript
-
-\begin_layout Plain Layout
-th
-\end_layout
-
-\end_inset
-
- column.
+, and no displacement follows.
  Try to verify with the table 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -27033,8 +27011,8 @@ noprefix "false"
  
 \family default
 is the displacement.
- As can be seen, the displacement is 4 bytes in size, which is equivalent
- to 32-bit, due to address-size override prefix.
+ In the first example, the no-base encoding requires a four-byte displacement.
+ The bytes are in little-endian order.
 \end_layout
 
 \end_deeper
@@ -27589,18 +27567,12 @@ Compat/Leg
 
 Mode
 \family default
- Many instructions do not have this field, but instead is replaced with
+ shows whether the encoding is valid in
  
-\family typewriter
-Compat/Leg Mode
-\family default
-, which stands for 
 \emph on
-Compatibility or Legacy Mode
+compatibility or legacy mode
 \emph default
-.
- This mode enables 64-bit variants of instructions to run normally in 16
- or 32-bit mode.
+ (16- or 32-bit code).
  
 \begin_inset Float margintable
 wide false
@@ -29873,11 +29845,11 @@ far, absolute
 \emph on
 memory location
 \emph default
- (as opposed to 
+ (unlike 
 \family typewriter
 /4
 \family default
-, which means stored in a register); in short, 
+, which can read a near target from a register or memory); in short, 
 \emph on
 a far pointer
 \emph default
@@ -29916,13 +29888,13 @@ is generated into:
 \begin_layout Standard
 \noindent
 \align left
-Since 
+The ModR/M byte 
 \family typewriter
 \color red
 28
 \family default
 \color inherit
- is the value in the 5th column of the table 
+ selects the /5 opcode extension and the memory operand [eax] in table 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "mod-rm-32"
@@ -29934,44 +29906,22 @@ reference "mod-rm-32"
 status collapsed
 
 \begin_layout Plain Layout
-Remember the prefix 
+In 16-bit code, the address-size prefix 
 \family typewriter
 67
 \family default
- indicates the instruction is used as 32-bit.
- The prefix only added if the default environment is assumed as 16-bit when
- generating code by an assembler.
+ lets the instruction use EAX to address memory. It does not change the size of the offset in the far pointer.
 \end_layout
 
 \end_inset
 
- that refers to 
-\family typewriter
-[eax]
-\family default
-, we successfully generate an instruction for a far jump.
- After CPU runs the instruction, the program counter 
-\family typewriter
-eip
-\family default
- and code segment register 
-\family typewriter
-cs 
-\family default
-is set to the memory address, stored in the memory location that 
-\family typewriter
-eax
-\family default
- points to, and CPU starts fetching code from the new address in 
-\family typewriter
-cs 
-\family default
-and 
-\family typewriter
-eip
-\family default
 .
- To make it more concrete, here is an example:
+ In this 16-bit example, the CPU reads a 16-bit offset followed by a 16-bit segment value from DS:EAX, then fetches the next instruction at the new CS:IP.
+ In 32-bit code the same assembly instruction encodes as
+\family typewriter
+ ff 28
+\family default
+ and reads a 32-bit offset followed by a 16-bit segment selector, as the figure shows.
 \end_layout
 
 \begin_layout Standard
@@ -29989,18 +29939,13 @@ begin{figure*}
 
 
 \backslash
-caption{far 
+caption{A far jump in 32-bit code. With 
 \backslash
-texttt{jmp} example, with the destination memory stored at address 
+texttt{eax = 0x1000}, the CPU reads the six-byte far pointer at 
 \backslash
-texttt{0x1000}, which is stored in 
+texttt{ds:0x1000} and continues at 
 \backslash
-texttt{eax} to be dereferenced.
- After CPU executes the instruction, code segment register 
-\backslash
-texttt{cs} and instruction pointer 
-\backslash
-texttt{eip} }
+texttt{cs:eip = 0x5678:0x00001234}.}
 \end_layout
 
 \end_inset
@@ -30049,12 +29994,11 @@ end{figure*}
 \begin_layout Standard
 \noindent
 \align left
-The far address consumes total of 6 bytes in size for a 16-bit segment and
- 32-bit address, which is encoded as 
+This six-byte far pointer is the 
 \family typewriter
 m16:32
 \family default
- from the table 
+ operand in table 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "jmp-instruction"
@@ -30062,36 +30006,27 @@ reference "jmp-instruction"
 \end_inset
 
 .
- As can be seen from the figure above, the 
+ The CPU loads the 
+\color red
+red
+\color inherit
+ bytes (34 12 00 00) into EIP as the little-endian offset 
+\family typewriter
+\color red
+0x00001234
+\family default
+\color inherit
+ and the 
 \color blue
 blue
 \color inherit
- part is a segment address, loaded into 
-\family typewriter
-cs
-\family default
- register with the value 
+ bytes (78 56) into CS as the selector 
 \family typewriter
 \color blue
 0x5678
 \family default
 \color inherit
-; the 
-\color red
-red
-\color inherit
- part is the memory address within that segment, loaded into 
-\family typewriter
-eip 
-\family default
-register with the value 
-\family typewriter
-\color red
-0x1234
-\family default
-\color inherit
- and start executing from there.
- 
+.
 \end_layout
 
 \begin_layout Standard
@@ -30104,7 +30039,7 @@ jmp
 EA
 \family default
  opcode jump to a direct absolute address.
- For example, the instruction:
+ Back in 16-bit code, the instruction:
 \end_layout
 
 \begin_layout LyX-Code
@@ -30146,15 +30081,11 @@ The address
 0x1234
 \family default
 \color inherit
- is right next to the opcode, unlike 
+ is encoded directly after the opcode. In the 
 \family typewriter
 FF /5
 \family default
- instruction that needs an indirect address in 
-\family typewriter
-eax
-\family default
- register.
+ example, the far pointer is read from memory instead.
 \end_layout
 
 \begin_layout Standard
@@ -30184,14 +30115,17 @@ Examine compiled data
 \end_layout
 
 \begin_layout Standard
-In this section, we will examine how data definition in C maps to its assembly
- form.
- The generated code is extracted from 
+In this section, we examine how C data definitions are represented in memory.
+ The command below displays data from the 
+\family typewriter
+.data
+\family default
+ and 
 \family typewriter
 .bss
 \family default
- section.
- That means, the assembly code displayed has no
+ sections. The instruction mnemonics are the disassembler's interpretation
+ of the data
 \begin_inset Foot
 status collapsed
 
@@ -30203,8 +30137,7 @@ Actually, code is just a type of data, and is often used for hijacking into
 
 \end_inset
 
-, aside from showing that such a value has an equivalent assembly opcode
- that represents an instruction.
+; they are not instructions the program executes.
 \end_layout
 
 \begin_layout Standard
@@ -32402,9 +32335,8 @@ String Data Types
 \end_layout
 
 \begin_layout Standard
-Although share the same name, string as defined by x86 is different than
- a string in C.
- x86 defines string as 
+The x86 and C definitions of a string differ.
+ The Intel manual describes strings as 
 \emph on
 
 \begin_inset Quotes eld
@@ -32417,13 +32349,12 @@ continuous sequences of bits, bytes, words, or doublewords
 
 \emph default
 .
- On the other hand, C defines a string as an array of 1-byte characters
- with a zero as the last element of the array to make a 
+ In C, a sequence of characters ending at the first null character is a 
 \emph on
 null-terminated string
 \emph default
 .
- This implies that strings in x86 are arrays, not C strings.
+ An x86 string need not have a null terminator.
  A programmer can define an array of bytes, words or doublewords with 
 \family typewriter
 char
@@ -33560,13 +33491,12 @@ char names[2][10] = {
 \end_layout
 
 \begin_layout Standard
-To access a name, we simply adjust the column index
+The first subscript selects a name, or row
 \begin_inset Foot
 status collapsed
 
 \begin_layout Plain Layout
-The left index is called column index since it changes the index based on
- a column.
+Each row reserves ten bytes for one name, including its null terminator.
 \end_layout
 
 \end_inset
@@ -33581,13 +33511,12 @@ names[0]
 names[1]
 \family default
 .
- To access individual character within a name, we use the row index
+ The second subscript selects a character, or column, within that row
 \begin_inset Foot
 status collapsed
 
 \begin_layout Plain Layout
-Same with column index, the right index is called row index since it changes
- the index based on a row.
+Subscripts start at zero, so the first character is in column zero.
 \end_layout
 
 \end_inset
@@ -33621,17 +33550,15 @@ o
 \end_layout
 
 \begin_layout Standard
-Without such syntax, we need to create a 20-byte array e.g.
- 
+If we stored the same names in a flat array of 20 bytes, we would write
 \family typewriter
-names[20]
+ names[10 * row + column]
 \family default
-, and whenever we want to access a character e.g.
- to check if the names contains with a number in it, we need to calculate
- the index manually.
- It would be distracting, since we constantly need to switch thinkings between
- the actual problem and the translate problem.
- 
+ to select a character. With two subscripts, we write
+\family typewriter
+ names[row][column]
+\family default
+ instead. We can focus on what to do with the character rather than how to calculate its position.
 \end_layout
 
 \begin_layout Standard
@@ -34249,7 +34176,7 @@ add
 \end_layout
 
 \begin_layout Standard
-The assembly code is straight forward: variable 
+The first two instructions load the values of 
 \family typewriter
 i
 \family default
@@ -34257,21 +34184,22 @@ i
 \family typewriter
 j
 \family default
- are stored in 
-\family typewriter
-eax
-\family default
- and 
+ into 
 \family typewriter
 edx
 \family default
- respectively, then added together with the 
+ and 
+\family typewriter
+eax
+\family default
+, respectively.
+ The 
 \family typewriter
 \color red
 add
 \family default
 \color inherit
- instruction, and the final result is stored into 
+ instruction adds these values and leaves the result in 
 \family typewriter
 eax
 \family default
@@ -35238,12 +35166,13 @@ end{figure*}
 \end_layout
 
 \begin_layout Standard
-After shifting to the left, the right most bit is set for Carry Flag in
+Each left shift fills the low bits with zeros.
+ The last bit shifted out at the high end is saved in the carry flag of
  
 \family typewriter
 EFLAGS
 \family default
- register.
+.
 \end_layout
 
 \end_deeper
@@ -36838,11 +36767,7 @@ Similar to
 \end_deeper
 \end_deeper
 \begin_layout Exercise
-Read section 
-\emph on
-3.5.2.4
-\emph default
-, 
+Read 
 \emph on
 
 \begin_inset Quotes eld
@@ -36854,7 +36779,8 @@ Partial Register Stalls
 
 
 \emph default
- to understand register stalls in general.
+ in Volume 1 of Intel's Optimization Reference Manual (section 3.5.2.3 in
+ revision 050).
 \begin_inset Separator latexpar
 \end_inset
 
@@ -38867,6 +38793,26 @@ caption{Function arguments and local variables in memory}
 
 \end_inset
 </cell>
+<cell multicolumn="1" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+ebp
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
 <cell alignment="center" valignment="top" usebox="none">
 \begin_inset Text
 
@@ -38891,7 +38837,7 @@ caption{Function arguments and local variables in memory}
 \begin_layout Plain Layout
 
 \family typewriter
-ebp+0xc
+ebp+0x4
 \end_layout
 
 \end_inset
@@ -38967,7 +38913,7 @@ ebp+0x8
 \begin_layout Plain Layout
 
 \family typewriter
-ebp+0x4
+ebp+0xc
 \end_layout
 
 \end_inset
@@ -38991,26 +38937,6 @@ ebp+0x4
 \end_inset
 </cell>
 <cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="1" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family typewriter
-ebp
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="2" alignment="center" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -39021,74 +38947,6 @@ ebp
 </cell>
 </row>
 <row>
-<cell multicolumn="1" alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family typewriter
-\begin_inset Formula $\downarrow$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
 <cell alignment="center" valignment="top" usebox="none">
 \begin_inset Text
 
@@ -39176,13 +39034,79 @@ ebp
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" topline="true" usebox="none">
+<cell alignment="center" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 \begin_inset Formula $\downarrow$
 \end_inset
 
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\downarrow$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
 
 \end_layout
 
@@ -39393,51 +39317,13 @@ ebp
 
 \begin_layout Plain Layout
 
-\color green
-b
+\family typewriter
+Old ebp
 \end_layout
 
 \end_inset
 </cell>
 <cell multicolumn="2" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="2" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="2" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="1" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\color red
-a
-\end_layout
-
-\end_inset
-</cell>
-<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -39502,13 +39388,51 @@ Return Address
 
 \end_inset
 </cell>
+<cell multicolumn="1" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\color red
+a
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
 <cell multicolumn="1" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
-\family typewriter
-Old ebp
+\color green
+b
 \end_layout
 
 \end_inset
@@ -39778,36 +39702,18 @@ Old ebp
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
 <cell multicolumn="1" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \family typewriter
-ebp+0x8
+ebp-0x8
 \end_layout
 
 \end_inset
 </cell>
-<cell multicolumn="2" alignment="center" valignment="top" usebox="none">
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -39840,12 +39746,30 @@ ebp+0x8
 \begin_layout Plain Layout
 
 \family typewriter
-ebp+0x4
+ebp-0x4
 \end_layout
 
 \end_inset
 </cell>
-<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -39941,33 +39865,6 @@ ebp+0x4
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
 \begin_inset Formula $\downarrow$
 \end_inset
 
@@ -40010,6 +39907,33 @@ ebp+0x4
 \begin_inset Formula $\downarrow$
 \end_inset
 
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
 
 \end_layout
 
@@ -40213,34 +40137,7 @@ ebp+0x4
 \begin_inset space ~
 \end_inset
 
-0xffe0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
+0xfff0
 \end_layout
 
 \end_inset
@@ -40324,6 +40221,33 @@ ebp+0x4
 
 \family typewriter
 N
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
 \end_layout
 
 \end_inset
@@ -40396,7 +40320,7 @@ end{figure*}
 \family typewriter
 N
 \family default
- = Next local variable starts here
+ marks the start of an unused four-byte slot in this example.
 \end_layout
 
 \begin_layout Standard
@@ -40483,7 +40407,7 @@ int main(int argc, char *argv[]) {
 
 \begin_layout Plain Layout
 
-    add(1,1);
+    add(1,2);
 \end_layout
 
 \begin_layout Plain Layout
@@ -63312,21 +63236,9 @@ Single stepping
 \end_layout
 
 \begin_layout Standard
-When breakpoint is implemented, it is easy to implement single stepping:
- a debugger simply places another 
-\family typewriter
-int 3
-\family default
- opcode in the next instruction.
- So, when a programmer sets a breakpoint at an instruction, the next instruction
- is automatically set by the debugger, thus enable instruction by instruction
- debugging.
- Similarly, source line by line debugging is just the placements of the
- very first opcodes in the two statements with two 
-\family typewriter
-int 3
-\family default
- opcodes.
+On x86, a debugger can step one machine instruction by setting the trap flag (TF) in EFLAGS and resuming the program.
+ After the instruction executes, the processor normally raises a debug exception. This works even if the instruction takes a branch: the debugger need not guess the next address or put an INT3 there.
+ To step one source line, the debugger uses line information from the compiler to decide when to stop. A single source line can span several instructions.
 \end_layout
 
 \begin_layout Subsection
@@ -65404,7 +65316,7 @@ Many embedded devices don't use an OS.
 
 \end_inset
 
- that runs and communicate directly with hardware.
+ that runs and communicates directly with hardware.
  To run an OS, the first thing to write is a bootloader.
  In this chapter, we are going to write a rudimentary bootloader, as our
  main focus is writing an operating system, not a bootloader.
@@ -66096,7 +66008,7 @@ conv=notrunc
 \family typewriter
 disk.img
 \family default
- with only 512 bytes, and we do not want that happens.
+ with only 512 bytes, and we do not want that.
  
 \end_layout
 
@@ -67049,6 +66961,22 @@ Return: None
 \end_layout
 
 \end_deeper
+\begin_layout Standard
+For the flat binary in this exercise, keep ORG 0x7c00 and set DS to zero before
+ loading the string address into SI. This makes DS:SI point to the string where
+ the BIOS loaded it. Before the first CALL or INT, set up a stack: with
+ interrupts disabled, set SS to zero and SP to 0x7c00. Clear the direction flag
+ so LODSB moves forward.
+\end_layout
+
+\begin_layout Standard
+In text mode, INT 0x10 with AH=0x09 writes the character in AL with attribute
+ BL; AH=0x0a preserves the existing attribute. Both take the display page in BH
+ (zero for page 0) and the repeat count in CX. Neither advances the cursor, so
+ move it before printing the next character. Return from a simple routine with
+ RET; use LEAVE only to dismantle a stack frame you set up.
+\end_layout
+
 \begin_layout Standard
 Test the routines by putting each in the bootloader source, compile and
  run.
@@ -69426,7 +69354,7 @@ OS=$(BUILD_DIR)/os/sample.o
 
 \begin_layout Plain Layout
 
-DISK_IMG=disk.img
+DISK_IMG=$(BUILD_DIR)/disk.img
 \end_layout
 
 \begin_layout Plain Layout
@@ -70223,7 +70151,7 @@ SRCS = lib1.c lib2.c main.c
 status open
 
 \begin_layout Plain Layout
-OBJS := $(SRC:.o=.c)
+OBJS := $(SRCS:.c=.o)
 \end_layout
 
 \end_inset
@@ -70399,7 +70327,7 @@ target
 \end_layout
 
 \begin_layout Standard
-Each time 
+When you run 
 \begin_inset Flex Code
 status open
 
@@ -70408,8 +70336,9 @@ make
 \end_layout
 
 \end_inset
-
- runs, by default if no target is supplied, it starts with 
+ without naming a target, it builds the default goal.
+ Unless you set the default goal explicitly, Make chooses the first eligible target in the makefile.
+ In this example, that target is 
 \begin_inset Flex Code
 status open
 
@@ -70418,60 +70347,9 @@ all
 \end_layout
 
 \end_inset
-
- target, go through every prerequisites and finally the body of 
-\begin_inset Flex Code
-status open
-
-\begin_layout Plain Layout
-all
-\end_layout
-
-\end_inset
-
 .
- 
-\begin_inset Flex Code
-status open
-
-\begin_layout Plain Layout
-all
-\end_layout
-
-\end_inset
-
- is analogous to 
-\begin_inset Flex Code
-status open
-
-\begin_layout Plain Layout
-main
-\end_layout
-
-\end_inset
-
- in other programming languages.
- However, if 
-\begin_inset Flex Code
-status open
-
-\begin_layout Plain Layout
-make
-\end_layout
-
-\end_inset
-
- is given a target, it will start from that target instead of 
-\begin_inset Flex Code
-status open
-
-\begin_layout Plain Layout
-main
-\end_layout
-
-\end_inset
-
-.
+ Make updates its prerequisites before running its recipe, if the recipe is needed.
+ If you name a target on the command line, Make builds that target instead.
  This feature is useful to automate multiple aspects in a project.
  For example, one target is for building the project, one target is for
  generating the documents e.g.
@@ -76754,6 +76632,17 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+raggedright{}
+\end_layout
+
+\end_inset
 
 \family typewriter
 LOAD
@@ -79041,7 +78930,7 @@ $(OS): $(OS_OBJS)
 
 \begin_layout Plain Layout
 
-	ld -m elf_i386 -T@|
+	ld -m elf_i386 -T @|
 \backslash
 color{blue}
 \backslash
@@ -82068,6 +81957,18 @@ status open
 \begin_inset Caption Standard
 
 \begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+raggedright{}
+\end_layout
+
+\end_inset
+
 A good binary layout.
 \end_layout
 
@@ -82187,12 +82088,12 @@ PHDRS
 
 \begin_layout Plain Layout
 
-  headers PT_PHDR FILEHDR PHDRS;
+  headers PT_PHDR PHDRS;
 \end_layout
 
 \begin_layout Plain Layout
 
-  code PT_LOAD;
+  code PT_LOAD FILEHDR PHDRS;
 \end_layout
 
 \begin_layout Plain Layout
@@ -82383,7 +82284,7 @@ $(OS): $(OS_OBJS)
 \backslash
 color{red}
 \backslash
-bfseries -nmagic|@ -Tos.lds $(OS_OBJS) -o $@
+bfseries -nmagic|@ -T os.lds $(OS_OBJS) -o $@
 \end_layout
 
 \end_inset
@@ -82446,7 +82347,7 @@ end{shellcommand}
 \end_layout
 
 \begin_layout Standard
-We update the rule so that the sectors are automatically calculated:
+Copy the ELF file through its last byte, including any partial sector:
 \begin_inset Separator latexpar
 \end_inset
 
@@ -82484,8 +82385,7 @@ bootdisk:  bootloader os
 
 \begin_layout Plain Layout
 
-	dd conv=notrunc if=$(OS) of=$(DISK_IMG) bs=512 count=$$(($(shell stat --printf=
-"%s" $(OS))/512)) seek=1
+	dd conv=notrunc if=$(OS) of=$(DISK_IMG) bs=512 seek=1
 \end_layout
 
 \end_inset
@@ -82494,16 +82394,21 @@ bootdisk:  bootloader os
 \end_layout
 
 \begin_layout Standard
-After updating the everything, recompiling the executable binary and we
- get the desired offset and virtual memory at 
-\family typewriter
-0x100
-\family default
- and 
-\family typewriter
-0x600
-\family default
-, respectively:
+Current GNU ld requires the program header table to lie inside a loadable
+ segment. In the final script, FILEHDR and PHDRS on PT_LOAD include the ELF
+ and program headers in that segment. The loadable segment starts at file
+ offset zero and address 0x500. The .text section still starts at file offset
+ 0x100 and address 0x600.
+\end_layout
+
+\begin_layout Standard
+The following readelf transcript and debugger screenshots are from the
+ original build; header rows and instruction bytes can differ. To run the
+ example with a current toolchain, use the files in code/chapter8/os and run
+ make -B before make qemu. The rebuilt image is build/disk.img. The sample
+ remains in real mode, so its Makefile uses GCC -m16. Its C entry point halts
+ rather than returning: the bootloader jumps to it without pushing a return
+ address.
 \end_layout
 
 \begin_layout Standard
@@ -83976,16 +83881,10 @@ Virtual Memory
 \end_layout
 
 \begin_layout Standard
-Physical memory is a contagious memory locations that has a simple mapping
- between a physical memory address and its corresponding location in memory,
- decoded by memory controller.
- On the other hand, *virtual memory* does not have direct mapping between
- a memory address and the corresponding physical memory location, even though
- it appears contagious from the view of an userspace program.
- Instead, virtual memory address is translated by OS into an actual physical
- memory address.
- For that reason, even addresses appear next to each other in virtual memory
- space, they are scattered through out the physical memory.
+A physical RAM address identifies a location that the memory controller can access.
+ A user-space program uses virtual addresses instead. The processor translates
+ these addresses using mappings set up by the operating system. Two pages
+ that are contiguous in virtual memory need not be contiguous in physical memory.
 \end_layout
 
 \begin_layout Standard

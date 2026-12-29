@@ -34,6 +34,13 @@ After completing this book, at the very least you will learn:
 
 [Download the book](https://github.com/tuhdo/os01/blob/master/Operating_Systems_From_0_to_1.pdf)
 
+# Reference manuals
+
+- [Intel 64 and IA-32 Architectures Software Developer's Manual](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html): Volumes 1 (basic architecture), 2 (instructions), and 3 (system programming). For exercise 4.3.1, use [Volume 2A, September 2016, section 1.3](https://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-vol-2a-manual.pdf#page=30).
+- [Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1, revision 050](https://cdrdv2-public.intel.com/821612/248966-Optimization-Reference-Manual-V1-050.pdf#page=124): exercise 4.9.1 uses the section on partial register stalls.
+- [Intel 3 Series Express Chipset Family Datasheet](https://www.intel.com/Assets/PDF/datasheet/316966.pdf): document 316966 covers the Q35 chipset used in the book.
+- [System V Application Binary Interface](https://www.sco.com/developers/gabi/): the generic ABI. For machine-specific details, see the [i386 and x86-64 processor supplements](https://gitlab.com/x86-psABIs).
+
 # The pedagogy of the book
 
 > You give a poor man a fish and you feed him for a day. You teach him to fish
@@ -149,6 +156,24 @@ following features are implemented:
 
 Paging and I/O are not yet implemented. I will try to implement it as the book progresses.
 
+# Build the book
+
+Use a POSIX shell with pdfLaTeX, BibTeX and MakeIndex. For a TeX Live
+installation on Debian, the book uses packages from `texlive-latex-extra`,
+`texlive-science` (algorithm2e), `texlive-bibtex-extra` (bibtopic),
+`texlive-fonts-recommended`, and Latin Modern (`lmodern`). Run this from the
+repository root:
+
+```sh
+./book_src/build.sh
+```
+
+The PDF is written to `book_src/build/os01.pdf`. The script runs BibTeX
+on the bibliography section, indexes the book, and repeats pdfLaTeX until
+the references, contents and index settle. It doesn't require LyX, Inkscape,
+or shell escape. The PDF counterparts needed for six SVG figures are included
+alongside their originals.
+
 # Contributing
 
 If you find any grammatical issues, please report it using Github Issues. Or, if
@@ -164,11 +189,9 @@ For example: `[pg.9][grammar] Incorrect verb usage`.
 - `Style`: indicates a style improvement.
 - `Content`: indicates problems with the content.
 
-Even better, you can make a pull request with the provided book source. The main
-content of the book is in the file "Operating Systems: From 0 to 1.lyx". You can
-edit the .txt file, then I will integrate the changes manually. It is a
-workaround for now since Lyx can cause a huge diff which makes it impossible to
-review changes.
+For a correction to the book, edit [the LaTeX source](book_src/os01.tex) and
+submit a pull request. The old LyX and text files are kept for reference;
+they are not build inputs.
 
 The book is in development, so please bear with me if the English irritates you.
 I really appreciate it.
